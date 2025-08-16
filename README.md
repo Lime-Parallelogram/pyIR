@@ -4,7 +4,7 @@
 
 > ##### ⚠️ *Note - This software has been modified since its demonstration in the original YouTube video. Please enjoy these improvements or find the original software in the `old` directory.  
 
-> ##### ⚠️ *This software if for execution on Raspberry Pi and other similar devices.
+> ##### ⚠️ *This software is for execution on Raspberry Pi and other similar devices.
 
 ***
 **pyIR** is a neat, object oriented library and helper program for making use of infrared receivers with a Raspberry Pi. Find accompanying YouTube video here: https://www.youtube.com/watch?v=KhiqINyHx08
@@ -35,7 +35,7 @@ This is a custom module which you may use in your own programs. Place the pyIR.p
 *name* - String identifier for remote  
 *protocol* - Protocol class (currently only pyIR.NEC)
 - Create a remote object using information from specified file.  
-```myRemote = loadRemote(filename) ```  
+```myRemote = pyIR.loadRemote(filename) ```  
 *filename* : path of data file
 
 #### Receiver functions:
@@ -44,6 +44,6 @@ This is a custom module which you may use in your own programs. Place the pyIR.p
 
 #### Remote functions:
 - ``` recordButton(Receiver, buttonNickname) ``` - Record button using the specified receiver object
-- ``` displayButtons(self) ``` - Print a tabular representation of all buttons in the remote
+- ``` displayButtons() ``` - Print a tabular representation of all buttons in the remote
 - ``` saveRemote(filename) ``` - Save the remote object to a text file with the specified path
 - ``` identifyButton(binary) ``` - Return the button object whose binary value matches the provided value
